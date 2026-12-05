@@ -1,0 +1,20 @@
+{
+  "name": "airflow_provider_fivetran_async",
+  "package": "airflow-provider-fivetran-async",
+  "version": "1.0.0",
+  "title": "مكتبة airflow_provider_fivetran_async — مكتبة fivetran_provider_async للغة APL للغة APL",
+  "description": "مكتبة fivetran_provider_async للغة APL. كلمات عربية للغة APL تلف حزمة fivetran_provider_async.",
+  "entry": "airflow_provider_fivetran_async_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "airflow-provider-fivetran-async"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "airflow_provider_fivetran_async"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-airflow_provider_fivetran_async"
+}
